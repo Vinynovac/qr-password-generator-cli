@@ -39,8 +39,8 @@
 1. Clone o projeto:
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd <PASTA_DO_PROJETO>
+git clone https://github.com/Vinynovac/qr-password-generator-cli.git
+cd qr-password-generator-cli
 
 
 
